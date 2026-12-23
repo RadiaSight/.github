@@ -52,10 +52,9 @@ MiniSight is self-contained: it has its own computer, LiDAR, GNSS receiver and b
 
 <img src="https://raw.githubusercontent.com/RadiaSight/.github/main/profile/assets/minisight-demo.webp" width="100%" alt="MiniSight ground station replaying a mission: a point cloud colored by height on a satellite basemap">
 
-<p align="center">
-  <!-- PHOTO: MiniSight payload on the Matrice 400 -->
-  <img src="https://raw.githubusercontent.com/RadiaSight/.github/main/profile/assets/placeholder-minisight-hardware.svg" width="60%" alt="MiniSight payload on the Matrice 400">
-</p>
+### Hardware
+
+<img src="https://raw.githubusercontent.com/RadiaSight/.github/main/profile/assets/minisight-harness.svg" width="100%" alt="MiniSight payload wiring: Jetson Orin Nano, 5G modem and antennas, LiDAR, GNSS antenna and UPS battery">
 
 ### Architecture
 
