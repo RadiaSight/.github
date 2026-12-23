@@ -18,8 +18,8 @@
 <text x="480.0" y="163" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#5E5D59" text-anchor="middle">common code and contracts</text>
 <rect x="48" y="182" width="234" height="104" rx="12" fill="#FFFFFF" stroke="#D1CFC5" stroke-width="1.2"/>
 <text x="165.0" y="222.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#141413" text-anchor="middle">Drone</text>
-<text x="165.0" y="240.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#5E5D59" text-anchor="middle">PX4, Jetson Orin Nano</text>
-<text x="165.0" y="257.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#5E5D59" text-anchor="middle">LiDAR, RadiaCode-102, camera</text>
+<text x="165.0" y="240.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#5E5D59" text-anchor="middle">PX4, Jetson Orin NX</text>
+<text x="165.0" y="257.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#5E5D59" text-anchor="middle">LiDAR, Radiacode, camera, GNSS</text>
 <rect x="363" y="182" width="234" height="104" rx="12" fill="#FFFFFF" stroke="#D1CFC5" stroke-width="1.2"/>
 <text x="480.0" y="222.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#141413" text-anchor="middle">Onboard stack</text>
 <text x="480.0" y="240.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#5E5D59" text-anchor="middle">GLIM SLAM, mission_manager,</text>

@@ -16,7 +16,8 @@ We build two real-time 3D mapping systems. Both run LiDAR SLAM on board and stre
 | | <img src="https://raw.githubusercontent.com/RadiaSight/.github/main/profile/assets/radiasight-icon.png" width="64" alt=""><br>RadiaSight | <img src="https://raw.githubusercontent.com/RadiaSight/.github/main/profile/assets/minisight-icon.png" width="64" alt=""><br>MiniSight |
 |---|---|---|
 | **What it is** | A drone that maps radiation | A survey payload carried by another aircraft, currently a DJI Matrice 400 |
-| **Sensors** | Livox MID-360 LiDAR, RadiaCode-102 gamma spectrometer, camera | Livox MID-360 LiDAR, u-blox ZED-F9P RTK GNSS, battery monitor |
+| **Sensors** | Livox MID-360 LiDAR, Radiacode 103 gamma spectrometer, IMX678 fisheye camera, u-blox ZED-F9P RTK GNSS | Livox MID-360 LiDAR, u-blox ZED-F9P RTK GNSS, battery monitor |
+| **Onboard computer** | Jetson Orin NX | Jetson Orin Nano |
 | **Link** | wfb-ng long-range radio | Private 5G, or the wfb-ng radio |
 | **Ground station** | ROG Ally | Linux laptop |
 | **Output** | 3D point cloud colored by radiation, with spectra | Georeferenced 3D point cloud, with measurements and LAS export |
