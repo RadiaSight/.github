@@ -72,7 +72,7 @@ text{font-family:Inter,'Segoe UI',Helvetica,Arial,sans-serif}
 
   <!-- small lead -->
   <path d="M640 940 V975 H600" fill="none" stroke="#c3c8ce" stroke-width="2"/>
-  <text class="bts" x="592" y="980" text-anchor="end">lead (as built)</text>
+  <text class="bts" x="592" y="980" text-anchor="end">lead</text>
 
   <!-- scale bar -->
   <line x1="60" y1="1150" x2="260" y2="1150" stroke="#14161a" stroke-width="3"/>
