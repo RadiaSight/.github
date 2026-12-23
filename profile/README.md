@@ -1,10 +1,3 @@
-<!--
-  Organization profile: RadiaSight/.github, profile/README.md
-  Images live in profile/assets/ (local copy: github_assets/).
-  To replace a placeholder, search for "SCREENSHOT" and swap the src below it.
--->
-
-<!-- SCREENSHOT: banner. This is the previous one; replace it if you take a newer capture. -->
 <img width="2560" height="1600" alt="RadiaSight ground station showing a radiation overlay on a 3D point cloud" src="https://github.com/user-attachments/assets/2419c7c6-bd5a-4623-beb7-a3dedffff44f" />
 
 <div align="center">
