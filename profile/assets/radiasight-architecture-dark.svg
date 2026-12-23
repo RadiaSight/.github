@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 1000" width="960" height="1000" role="img" aria-label="RadiaSight: sensors on the drone feed ROS 2 nodes, which send signed MAVLink, point clouds and video over one radio link to the ROG Ally ground station">
+<title>RadiaSight architecture</title>
+<defs>
+<marker id="edge" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1.5 1.5 L8.5 5 L1.5 8.5" fill="none" stroke="#9C9A92" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="acc" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1.5 1.5 L8.5 5 L1.5 8.5" fill="none" stroke="#E08A6A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect x="0" y="0" width="960" height="1000" rx="20" fill="#1F1E1D"/>
+<text x="40" y="56" font-family="ui-serif, Georgia, 'Times New Roman', serif" font-size="28" font-weight="500" fill="#FAF9F5" text-anchor="start">RadiaSight</text>
+<text x="40" y="82" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#B8B5AA" text-anchor="start">A drone that maps radiation in 3D while it flies</text>
+<rect x="30" y="108" width="900" height="552" rx="12" fill="#282725" stroke="#4D4C48" stroke-width="1.2"/>
+<text x="50" y="136" font-family="ui-serif, Georgia, 'Times New Roman', serif" font-size="17" font-weight="500" fill="#FAF9F5" text-anchor="start">On the drone</text>
+<text x="910" y="136" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#B8B5AA" text-anchor="end">Jetson Orin Nano, ROS 2 Humble</text>
+<rect x="60" y="154" width="195" height="72" rx="12" fill="#33322F" stroke="#4D4C48" stroke-width="1.2"/>
+<text x="157.5" y="186.5" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#FAF9F5" text-anchor="middle">RadiaCode-102</text>
+<text x="157.5" y="204.5" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#B8B5AA" text-anchor="middle">gamma spectrometer</text>
+<rect x="275" y="154" width="195" height="72" rx="12" fill="#3D3D3A" stroke="#4D4C48" stroke-width="1.2"/>
+<text x="372.5" y="186.5" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#FAF9F5" text-anchor="middle">Onboard archive</text>
+<text x="372.5" y="204.5" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#B8B5AA" text-anchor="middle">MCAP on NVMe</text>
+<rect x="490" y="154" width="195" height="72" rx="12" fill="#33322F" stroke="#4D4C48" stroke-width="1.2"/>
+<text x="587.5" y="186.5" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#FAF9F5" text-anchor="middle">Livox MID-360</text>
+<text x="587.5" y="204.5" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#B8B5AA" text-anchor="middle">LiDAR and IMU</text>
+<rect x="705" y="154" width="195" height="72" rx="12" fill="#33322F" stroke="#4D4C48" stroke-width="1.2"/>
+<text x="802.5" y="186.5" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#FAF9F5" text-anchor="middle">OV5647 camera</text>
+<text x="802.5" y="204.5" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#B8B5AA" text-anchor="middle">CSI</text>
+<rect x="45" y="262" width="655" height="150" rx="14" fill="none" stroke="#E08A6A" stroke-width="1.2" stroke-dasharray="5 5"/>
+<text x="171" y="284" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#E08A6A" text-anchor="start">Runs only during a mission</text>
+<rect x="60" y="300" width="195" height="88" rx="12" fill="#33322F" stroke="#4D4C48" stroke-width="1.2"/>
+<text x="157.5" y="332.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#FAF9F5" text-anchor="middle">radiacode_node</text>
+<text x="157.5" y="350.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#B8B5AA" text-anchor="middle">dose rate, count rate,</text>
+<text x="157.5" y="367.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#B8B5AA" text-anchor="middle">spectrum</text>
+<rect x="275" y="300" width="195" height="88" rx="12" fill="#33322F" stroke="#4D4C48" stroke-width="1.2"/>
+<text x="372.5" y="332.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#FAF9F5" text-anchor="middle">mission_recorder</text>
+<text x="372.5" y="350.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#B8B5AA" text-anchor="middle">records raw sensor</text>
+<text x="372.5" y="367.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#B8B5AA" text-anchor="middle">data and poses</text>
+<rect x="490" y="300" width="195" height="88" rx="12" fill="#33322F" stroke="#4D4C48" stroke-width="1.2"/>
+<text x="587.5" y="340.5" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#FAF9F5" text-anchor="middle">GLIM</text>
+<text x="587.5" y="358.5" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#B8B5AA" text-anchor="middle">LiDAR-inertial SLAM</text>
+<path d="M157.5 226 L157.5 300" fill="none" stroke="#9C9A92" stroke-width="1.7" stroke-linecap="round" marker-end="url(#edge)"/>
+<path d="M587.5 226 L587.5 300" fill="none" stroke="#9C9A92" stroke-width="1.7" stroke-linecap="round" marker-end="url(#edge)"/>
+<path d="M372.5 300 L372.5 226" fill="none" stroke="#9C9A92" stroke-width="1.7" stroke-linecap="round" marker-end="url(#edge)"/>
+<path d="M255 344 L275 344" fill="none" stroke="#9C9A92" stroke-width="1.7" stroke-linecap="round" marker-end="url(#edge)"/>
+<path d="M490 344 L470 344" fill="none" stroke="#9C9A92" stroke-width="1.7" stroke-linecap="round" marker-end="url(#edge)"/>
+<rect x="60" y="530" width="195" height="100" rx="12" fill="#33322F" stroke="#4D4C48" stroke-width="1.2"/>
+<text x="157.5" y="568.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#FAF9F5" text-anchor="middle">mission_manager</text>
+<text x="157.5" y="586.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#B8B5AA" text-anchor="middle">starts and stops missions,</text>
+<text x="157.5" y="603.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#B8B5AA" text-anchor="middle">signs telemetry</text>
+<rect x="275" y="530" width="195" height="100" rx="12" fill="#33322F" stroke="#4D4C48" stroke-width="1.2" stroke-dasharray="5 5"/>
+<text x="372.5" y="568.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#FAF9F5" text-anchor="middle">PX4</text>
+<text x="372.5" y="586.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#B8B5AA" text-anchor="middle">flight controller</text>
+<text x="372.5" y="603.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#B8B5AA" text-anchor="middle">(link planned)</text>
+<rect x="490" y="530" width="195" height="100" rx="12" fill="#33322F" stroke="#4D4C48" stroke-width="1.2"/>
+<text x="587.5" y="568.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#FAF9F5" text-anchor="middle">cloud_streamer</text>
+<text x="587.5" y="586.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#B8B5AA" text-anchor="middle">live point cloud</text>
+<text x="587.5" y="603.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#B8B5AA" text-anchor="middle">preview</text>
+<rect x="705" y="530" width="195" height="100" rx="12" fill="#33322F" stroke="#4D4C48" stroke-width="1.2"/>
+<text x="802.5" y="568.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#FAF9F5" text-anchor="middle">video_service</text>
+<text x="802.5" y="586.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#B8B5AA" text-anchor="middle">archives the source,</text>
+<text x="802.5" y="603.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#B8B5AA" text-anchor="middle">sends an H.264 preview</text>
+<path d="M802.5 226 L802.5 530" fill="none" stroke="#9C9A92" stroke-width="1.7" stroke-linecap="round" marker-end="url(#edge)"/>
+<path d="M157.5 388 L157.5 530" fill="none" stroke="#9C9A92" stroke-width="1.7" stroke-linecap="round" marker-end="url(#edge)"/>
+<text x="167.5" y="440" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#B8B5AA" text-anchor="start">measurements</text>
+<path d="M547.5 388 L547.5 468 Q547.5 478 537.5 478 L227.5 478 Q217.5 478 217.5 488 L217.5 530" fill="none" stroke="#9C9A92" stroke-width="1.7" stroke-linecap="round" marker-end="url(#edge)"/>
+<text x="392.5" y="468" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#B8B5AA" text-anchor="middle">pose, SLAM health</text>
+<path d="M617.5 388 L617.5 530" fill="none" stroke="#9C9A92" stroke-width="1.7" stroke-linecap="round" marker-end="url(#edge)"/>
+<text x="627.5" y="468" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#B8B5AA" text-anchor="start">aligned clouds</text>
+<path d="M70 530 L70 412" fill="none" stroke="#E08A6A" stroke-width="1.7" stroke-linecap="round" stroke-dasharray="5 5" marker-end="url(#acc)"/>
+<text x="78" y="510" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#E08A6A" text-anchor="start">start / stop</text>
+<rect x="30" y="722" width="900" height="52" rx="26" fill="#46302A" stroke="#E08A6A" stroke-width="1.2"/>
+<text x="480" y="753" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#FAF9F5" text-anchor="middle">wfb-ng radio: one encrypted long-range Wi-Fi link</text>
+<path d="M157.5 630 L157.5 722" fill="none" stroke="#E08A6A" stroke-width="1.7" stroke-linecap="round" marker-start="url(#acc)" marker-end="url(#acc)"/>
+<text x="169.5" y="694" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#E08A6A" text-anchor="start">signed MAVLink 2</text>
+<path d="M422.5 630 L422.5 722" fill="none" stroke="#9C9A92" stroke-width="1.7" stroke-linecap="round" stroke-dasharray="5 5" marker-start="url(#edge)" marker-end="url(#edge)"/>
+<path d="M587.5 630 L587.5 722" fill="none" stroke="#E08A6A" stroke-width="1.7" stroke-linecap="round" marker-end="url(#acc)"/>
+<text x="599.5" y="694" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#E08A6A" text-anchor="start">cloud over UDP</text>
+<path d="M802.5 630 L802.5 722" fill="none" stroke="#E08A6A" stroke-width="1.7" stroke-linecap="round" marker-end="url(#acc)"/>
+<text x="814.5" y="694" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#E08A6A" text-anchor="start">video over RTP</text>
+<rect x="30" y="822" width="900" height="148" rx="12" fill="#282725" stroke="#4D4C48" stroke-width="1.2"/>
+<text x="50" y="952" font-family="ui-serif, Georgia, 'Times New Roman', serif" font-size="17" font-weight="500" fill="#FAF9F5" text-anchor="start">On the ground</text>
+<text x="910" y="952" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#B8B5AA" text-anchor="end">GCS_RadiaSight on a ROG Ally, Qt 6 and Vulkan</text>
+<rect x="60" y="840" width="410" height="82" rx="12" fill="#33322F" stroke="#4D4C48" stroke-width="1.2"/>
+<text x="265.0" y="877.5" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#FAF9F5" text-anchor="middle">Mission control and radiation</text>
+<text x="265.0" y="895.5" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#B8B5AA" text-anchor="middle">radiation field, spectrum, waterfall, time series</text>
+<rect x="490" y="840" width="195" height="82" rx="12" fill="#33322F" stroke="#4D4C48" stroke-width="1.2"/>
+<text x="587.5" y="877.5" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#FAF9F5" text-anchor="middle">Vulkan renderer</text>
+<text x="587.5" y="895.5" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#B8B5AA" text-anchor="middle">live 3D point cloud</text>
+<rect x="705" y="840" width="195" height="82" rx="12" fill="#33322F" stroke="#4D4C48" stroke-width="1.2"/>
+<text x="802.5" y="877.5" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#FAF9F5" text-anchor="middle">Live video</text>
+<text x="802.5" y="895.5" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#B8B5AA" text-anchor="middle">hardware decoding</text>
+<path d="M157.5 774 L157.5 840" fill="none" stroke="#E08A6A" stroke-width="1.7" stroke-linecap="round" marker-start="url(#acc)" marker-end="url(#acc)"/>
+<path d="M587.5 774 L587.5 840" fill="none" stroke="#E08A6A" stroke-width="1.7" stroke-linecap="round" marker-end="url(#acc)"/>
+<path d="M802.5 774 L802.5 840" fill="none" stroke="#E08A6A" stroke-width="1.7" stroke-linecap="round" marker-end="url(#acc)"/>
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 610" width="960" height="610" role="img" aria-label="RadiaSight and MiniSight side by side, with the onboard stack, protocol and renderer that they share between them">
+<title>RadiaSight and MiniSight</title>
+<defs>
+<marker id="edge" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1.5 1.5 L8.5 5 L1.5 8.5" fill="none" stroke="#9C9A92" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<marker id="acc" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1.5 1.5 L8.5 5 L1.5 8.5" fill="none" stroke="#E08A6A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs>
+<rect x="0" y="0" width="960" height="610" rx="20" fill="#1F1E1D"/>
+<text x="40" y="56" font-family="ui-serif, Georgia, 'Times New Roman', serif" font-size="28" font-weight="500" fill="#FAF9F5" text-anchor="start">Two systems, one stack</text>
+<text x="40" y="82" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#B8B5AA" text-anchor="start">What each system adds, and what they share</text>
+<rect x="30" y="108" width="270" height="472" rx="12" fill="#282725" stroke="#4D4C48" stroke-width="1.2"/>
+<text x="165.0" y="142" font-family="ui-serif, Georgia, 'Times New Roman', serif" font-size="21" font-weight="500" fill="#FAF9F5" text-anchor="middle">RadiaSight</text>
+<text x="165.0" y="163" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#B8B5AA" text-anchor="middle">radiation mapping drone</text>
+<rect x="660" y="108" width="270" height="472" rx="12" fill="#282725" stroke="#4D4C48" stroke-width="1.2"/>
+<text x="795.0" y="142" font-family="ui-serif, Georgia, 'Times New Roman', serif" font-size="21" font-weight="500" fill="#FAF9F5" text-anchor="middle">MiniSight</text>
+<text x="795.0" y="163" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#B8B5AA" text-anchor="middle">survey payload</text>
+<rect x="345" y="108" width="270" height="472" rx="12" fill="#46302A" stroke="#E08A6A" stroke-width="1.2"/>
+<text x="480.0" y="142" font-family="ui-serif, Georgia, 'Times New Roman', serif" font-size="21" font-weight="500" fill="#FAF9F5" text-anchor="middle">Shared</text>
+<text x="480.0" y="163" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#B8B5AA" text-anchor="middle">common code and contracts</text>
+<rect x="48" y="182" width="234" height="104" rx="12" fill="#33322F" stroke="#4D4C48" stroke-width="1.2"/>
+<text x="165.0" y="222.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#FAF9F5" text-anchor="middle">Drone</text>
+<text x="165.0" y="240.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#B8B5AA" text-anchor="middle">PX4, Jetson Orin Nano</text>
+<text x="165.0" y="257.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#B8B5AA" text-anchor="middle">LiDAR, RadiaCode-102, camera</text>
+<rect x="363" y="182" width="234" height="104" rx="12" fill="#33322F" stroke="#4D4C48" stroke-width="1.2"/>
+<text x="480.0" y="222.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#FAF9F5" text-anchor="middle">Onboard stack</text>
+<text x="480.0" y="240.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#B8B5AA" text-anchor="middle">GLIM SLAM, mission_manager,</text>
+<text x="480.0" y="257.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#B8B5AA" text-anchor="middle">mission_recorder, cloud_streamer</text>
+<rect x="678" y="182" width="234" height="104" rx="12" fill="#33322F" stroke="#4D4C48" stroke-width="1.2"/>
+<text x="795.0" y="222.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#FAF9F5" text-anchor="middle">Payload</text>
+<text x="795.0" y="240.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#B8B5AA" text-anchor="middle">Jetson Orin Nano</text>
+<text x="795.0" y="257.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#B8B5AA" text-anchor="middle">LiDAR, RTK GNSS, UPS</text>
+<path d="M363 234 L282 234" fill="none" stroke="#E08A6A" stroke-width="1.7" stroke-linecap="round" marker-end="url(#acc)"/>
+<path d="M597 234 L678 234" fill="none" stroke="#E08A6A" stroke-width="1.7" stroke-linecap="round" marker-end="url(#acc)"/>
+<rect x="48" y="316" width="234" height="104" rx="12" fill="#33322F" stroke="#4D4C48" stroke-width="1.2"/>
+<text x="165.0" y="356.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#FAF9F5" text-anchor="middle">wfb-ng radio</text>
+<text x="165.0" y="374.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#B8B5AA" text-anchor="middle">long range, no network needed</text>
+<text x="165.0" y="391.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#B8B5AA" text-anchor="middle">telemetry, cloud and video</text>
+<rect x="363" y="316" width="234" height="104" rx="12" fill="#33322F" stroke="#4D4C48" stroke-width="1.2"/>
+<text x="480.0" y="356.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#FAF9F5" text-anchor="middle">radiasight_messages</text>
+<text x="480.0" y="374.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#B8B5AA" text-anchor="middle">signed MAVLink 2 telemetry,</text>
+<text x="480.0" y="391.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#B8B5AA" text-anchor="middle">point clouds over UDP</text>
+<rect x="678" y="316" width="234" height="104" rx="12" fill="#33322F" stroke="#4D4C48" stroke-width="1.2"/>
+<text x="795.0" y="356.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#FAF9F5" text-anchor="middle">Private 5G</text>
+<text x="795.0" y="374.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#B8B5AA" text-anchor="middle">or the wfb-ng radio</text>
+<text x="795.0" y="391.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#B8B5AA" text-anchor="middle">telemetry and cloud</text>
+<path d="M363 368 L282 368" fill="none" stroke="#E08A6A" stroke-width="1.7" stroke-linecap="round" marker-end="url(#acc)"/>
+<path d="M597 368 L678 368" fill="none" stroke="#E08A6A" stroke-width="1.7" stroke-linecap="round" marker-end="url(#acc)"/>
+<rect x="48" y="450" width="234" height="104" rx="12" fill="#33322F" stroke="#4D4C48" stroke-width="1.2"/>
+<text x="165.0" y="490.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#FAF9F5" text-anchor="middle">GCS_RadiaSight</text>
+<text x="165.0" y="508.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#B8B5AA" text-anchor="middle">ROG Ally</text>
+<text x="165.0" y="525.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#B8B5AA" text-anchor="middle">radiation, video, 3D cloud</text>
+<rect x="363" y="450" width="234" height="104" rx="12" fill="#33322F" stroke="#4D4C48" stroke-width="1.2"/>
+<text x="480.0" y="490.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#FAF9F5" text-anchor="middle">Renderer and data path</text>
+<text x="480.0" y="508.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#B8B5AA" text-anchor="middle">Qt 6 and Vulkan 1.3,</text>
+<text x="480.0" y="525.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#B8B5AA" text-anchor="middle">fixes ported between both</text>
+<rect x="678" y="450" width="234" height="104" rx="12" fill="#33322F" stroke="#4D4C48" stroke-width="1.2"/>
+<text x="795.0" y="490.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#FAF9F5" text-anchor="middle">GCS_MiniSight</text>
+<text x="795.0" y="508.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#B8B5AA" text-anchor="middle">Linux laptop</text>
+<text x="795.0" y="525.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#B8B5AA" text-anchor="middle">georeferenced 3D cloud</text>
+<path d="M363 502 L282 502" fill="none" stroke="#E08A6A" stroke-width="1.7" stroke-linecap="round" marker-end="url(#acc)"/>
+<path d="M597 502 L678 502" fill="none" stroke="#E08A6A" stroke-width="1.7" stroke-linecap="round" marker-end="url(#acc)"/>
+<path d="M165.0 286 L165.0 316" fill="none" stroke="#9C9A92" stroke-width="1.7" stroke-linecap="round" marker-start="url(#edge)" marker-end="url(#edge)"/>
+<path d="M165.0 420 L165.0 450" fill="none" stroke="#9C9A92" stroke-width="1.7" stroke-linecap="round" marker-start="url(#edge)" marker-end="url(#edge)"/>
+<path d="M795.0 286 L795.0 316" fill="none" stroke="#9C9A92" stroke-width="1.7" stroke-linecap="round" marker-start="url(#edge)" marker-end="url(#edge)"/>
+<path d="M795.0 420 L795.0 450" fill="none" stroke="#9C9A92" stroke-width="1.7" stroke-linecap="round" marker-start="url(#edge)" marker-end="url(#edge)"/>
+</svg>
