@@ -32,10 +32,11 @@ RadiaSight combines LiDAR SLAM with a gamma spectrometer to show where radiation
 
 <img src="https://raw.githubusercontent.com/RadiaSight/.github/main/profile/assets/radiasight-demo.webp" width="100%" alt="RadiaSight ground station replaying a mission: a point cloud with the radiation overlay, waterfall and count rate">
 
-<p align="center">
-  <!-- PHOTO: RadiaSight drone -->
-  <img src="https://raw.githubusercontent.com/RadiaSight/.github/main/profile/assets/placeholder-radiasight-hardware.svg" width="60%" alt="RadiaSight drone">
-</p>
+### Hardware
+
+<img src="https://raw.githubusercontent.com/RadiaSight/.github/main/profile/assets/radiasight-harness.svg" width="100%" alt="RadiaSight drone wiring: battery, onboard computer, LiDAR, Radiacode, radio, GNSS, camera, flight controller and motors">
+
+<img src="https://raw.githubusercontent.com/RadiaSight/.github/main/profile/assets/radiasight-ground-station.svg" width="100%" alt="RadiaSight ground station from the rear: ROG Ally with the wfb-ng radio module and two antennas">
 
 ### Architecture
 
