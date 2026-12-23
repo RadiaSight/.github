@@ -1,5 +1,3 @@
-<img width="2560" height="1600" alt="RadiaSight ground station showing a radiation overlay on a 3D point cloud" src="https://github.com/user-attachments/assets/2419c7c6-bd5a-4623-beb7-a3dedffff44f" />
-
 <div align="center">
 
 [![Documentation](https://img.shields.io/badge/docs-rimaspec-007EC6?style=for-the-badge&logo=read-the-docs&logoColor=white)](https://docs.rimaspec.upc.edu/books/radiasight)
