@@ -30,14 +30,11 @@ We build two real-time 3D mapping systems. Both run LiDAR SLAM on board and stre
 
 RadiaSight combines LiDAR SLAM with a gamma spectrometer to show where radiation is while the drone is still flying. The ground station displays the radiation field over the point cloud, next to the spectrum, waterfall, time series and live video.
 
-<!-- SCREENSHOT: RadiaSight ground station, live mission with radiation overlay and video -->
-<img src="https://raw.githubusercontent.com/RadiaSight/.github/main/profile/assets/placeholder-radiasight-gcs.svg" width="100%" alt="RadiaSight ground station during a live mission">
+<img src="https://raw.githubusercontent.com/RadiaSight/.github/main/profile/assets/radiasight-demo.webp" width="100%" alt="RadiaSight ground station replaying a mission: a point cloud with the radiation overlay, waterfall and count rate">
 
-<p>
-  <!-- SCREENSHOT: photo of the RadiaSight drone -->
-  <img src="https://raw.githubusercontent.com/RadiaSight/.github/main/profile/assets/placeholder-radiasight-hardware.svg" width="49%" alt="RadiaSight drone">
-  <!-- SCREENSHOT: RadiaSight spectrum and waterfall views -->
-  <img src="https://raw.githubusercontent.com/RadiaSight/.github/main/profile/assets/placeholder-radiasight-spectrum.svg" width="49%" alt="RadiaSight spectrum and waterfall views">
+<p align="center">
+  <!-- PHOTO: RadiaSight drone -->
+  <img src="https://raw.githubusercontent.com/RadiaSight/.github/main/profile/assets/placeholder-radiasight-hardware.svg" width="60%" alt="RadiaSight drone">
 </p>
 
 ### Architecture
@@ -51,14 +48,11 @@ RadiaSight combines LiDAR SLAM with a gamma spectrometer to show where radiation
 
 MiniSight is self-contained: it has its own computer, LiDAR, GNSS receiver and battery, and the aircraft only carries it. The ground station places the live point cloud on an offline basemap using the payload's GNSS track, and sends it RTK corrections.
 
-<!-- SCREENSHOT: MiniSight ground station, live point cloud on the basemap -->
-<img src="https://raw.githubusercontent.com/RadiaSight/.github/main/profile/assets/placeholder-minisight-gcs.svg" width="100%" alt="MiniSight ground station with a georeferenced point cloud">
+<img src="https://raw.githubusercontent.com/RadiaSight/.github/main/profile/assets/minisight-demo.webp" width="100%" alt="MiniSight ground station replaying a mission: a point cloud colored by height on a satellite basemap">
 
-<p>
-  <!-- SCREENSHOT: photo of the MiniSight payload on the Matrice 400 -->
-  <img src="https://raw.githubusercontent.com/RadiaSight/.github/main/profile/assets/placeholder-minisight-hardware.svg" width="49%" alt="MiniSight payload on the Matrice 400">
-  <!-- SCREENSHOT: MiniSight measurements on a finished mission -->
-  <img src="https://raw.githubusercontent.com/RadiaSight/.github/main/profile/assets/placeholder-minisight-measure.svg" width="49%" alt="Measurements on a MiniSight mission">
+<p align="center">
+  <!-- PHOTO: MiniSight payload on the Matrice 400 -->
+  <img src="https://raw.githubusercontent.com/RadiaSight/.github/main/profile/assets/placeholder-minisight-hardware.svg" width="60%" alt="MiniSight payload on the Matrice 400">
 </p>
 
 ### Architecture
